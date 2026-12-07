@@ -458,8 +458,8 @@
         "Euclidean assignment": "欧式距离分配",
         "Squared hyperbolic assignment": "平方双曲距离分配"
       },
-      "desc_en": "Euclidean assignment reaches 78.9%, close to removing the bank (79.0%); squared hyperbolic assignment reaches 80.6%. These results compare performance and do not establish a training-convergence mechanism.",
-      "desc_zh": "欧式距离分配为 78.9%，与不使用原型库的 79.0% 接近；平方双曲距离分配为 80.6%。这些结果比较配准性能，并不证明训练收敛机制。"
+      "desc_en": "Euclidean assignment achieves 78.9% registration recall, comparable to 79.0% without the prototype bank. Squared hyperbolic assignment reaches 80.6%, improving recall by 1.7 percentage points over Euclidean assignment.",
+      "desc_zh": "欧式距离分配的配准召回率为 78.9%，与不使用原型库的 79.0% 接近；平方双曲距离分配达到 80.6%，比欧式距离分配提高 1.7 个百分点。"
     },
     {
       "id": "tab6",
